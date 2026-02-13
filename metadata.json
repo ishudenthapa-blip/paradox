@@ -1,0 +1,8 @@
+
+{
+  "name": "TrustKhata - Mutual Approval Ledger",
+  "description": "A B2B and B2C digital debit-credit ledger app where every entry requires mutual approval from both parties via a secure PIN, ensuring trust and transparency in business transactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
